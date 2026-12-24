@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Zelina Lab | Research meets technology</title>
+  <desc id="desc">A research portfolio about artificial intelligence, economics and fiscal and tax policy.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101D33"/><stop offset="1" stop-color="#183E54"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5B9EC4"/><stop offset="1" stop-color="#87E8CC"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M 36 0 L 0 0 0 36" fill="none" stroke="#B1DEF1" stroke-opacity=".07"/></pattern>
+    <clipPath id="clip"><rect width="1200" height="360" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+    <rect x="0" y="0" width="7" height="360" fill="#87E8CC"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="62" y="60" font-size="17" letter-spacing="3.4" font-weight="700" fill="#87E8CC">RESEARCH · DATA · TECHNOLOGY</text>
+      <text x="58" y="147" font-size="76" font-weight="700" letter-spacing="-3" fill="#F1F8FF">Zelina<tspan dx="12" fill="#87E8CC">Lab</tspan></text>
+      <text x="62" y="198" font-size="26" fill="#D0E2EF">Exploring economics in the age of AI.</text>
+      <text x="62" y="234" font-size="17" fill="#A8C5D7">From economic questions to evidence-based research tools.</text>
+      <g transform="translate(62 272)" font-size="15" font-weight="600">
+        <rect width="142" height="36" rx="18" fill="#243F56" stroke="#578199"/><text x="71" y="23" text-anchor="middle" fill="#D9F3F9">Fiscal &amp; Tax</text>
+        <g transform="translate(155)"><rect width="132" height="36" rx="18" fill="#243F56" stroke="#578199"/><text x="66" y="23" text-anchor="middle" fill="#D9F3F9">AI Research</text></g>
+        <g transform="translate(300)"><rect width="142" height="36" rx="18" fill="#243F56" stroke="#578199"/><text x="71" y="23" text-anchor="middle" fill="#D9F3F9">Open Tools</text></g>
+      </g>
+      <!-- An abstract research flow; not a quantitative chart. -->
+      <g transform="translate(810 58)">
+        <circle cx="154" cy="122" r="108" fill="#1C394C" stroke="#6BB4C9" stroke-opacity=".24"/>
+        <circle cx="154" cy="122" r="84" stroke="#87E8CC" fill="none" stroke-opacity=".32" stroke-dasharray="4 8"/>
+        <path d="M48 158 C79 71 111 199 154 122 S216 30 258 86" stroke="url(#line)" stroke-width="3" fill="none"/>
+        <path d="M69 55 L154 122 L243 197" stroke="#749CB9" stroke-opacity=".65" stroke-dasharray="6 6" stroke-width="2" fill="none"/>
+        <circle cx="48" cy="158" r="6" fill="#80C4DD"/><circle cx="69" cy="55" r="5" fill="#87E8CC"/><circle cx="258" cy="86" r="6" fill="#87E8CC"/><circle cx="243" cy="197" r="5" fill="#80C4DD"/>
+        <circle cx="154" cy="122" r="44" fill="#122B3D" stroke="#87E8CC" stroke-width="2"/>
+        <path d="M136 105 H173 L135 139 H174" fill="none" stroke="#E8FBF4" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <text x="154" y="260" fill="#B5CADB" text-anchor="middle" font-size="13" letter-spacing="2.5">QUESTION → EVIDENCE → MODEL</text>
+      </g>
+    </g>
+  </g>
+</svg>
